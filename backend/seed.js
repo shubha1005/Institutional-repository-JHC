@@ -6,7 +6,7 @@ require("dotenv").config();
 const User = require("./models/User");
 
 async function createUsers() {
-  await mongoose.connect(process.env.MONGO_URI || "mongodb://localhost:27017/institutional_repo");
+  await mongoose.connect(process.env.MONGO_URI || "mongodb+srv://sahilashar21:LOBqKPV3GcmxNEsJ@cluster0.qbnh7lv.mongodb.net/library?retryWrites=true&w=majority&appName=Cluster0");
 
   // College UID-based users
   const users = [
@@ -17,6 +17,7 @@ async function createUsers() {
     { name: "Bhakti Bagal", email: "23BSD005", password: "password123", role: "user" },
     { name: "Ritesh Pal", email: "23BSD023", password: "password123", role: "user" },
     { name: "Admin1", email: "admin@gmail.com", password: "password123", role: "admin" },
+    { name: "Admin12 ", email: "admin22@gmail.com", password: "password123", role: "admin" },
     { name: "clerk", email: "clerk@gmail.com", password: "password123", role: "clerk" }
   ];
 

@@ -17,7 +17,7 @@ app.use(cors());
 app.use(express.json());
 
 // 🧠 MongoDB Connection
-mongoose.connect("mongodb://localhost:27017/institutional_repo", {
+mongoose.connect("mongodb+srv://sahilashar21:LOBqKPV3GcmxNEsJ@cluster0.qbnh7lv.mongodb.net/library?retryWrites=true&w=majority&appName=Cluster0", {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })
